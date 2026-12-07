@@ -14,7 +14,7 @@ function preload() {
   // It also hides the videos from initially showning when preloaded + Empties the Array\
   // Whilst `currentVideo` is set to 0 as a variable I always like to just be 100% sure its at 0. 
   
-  vid1 = createVideo('Video1.mp4');
+  vid1 = createVide o('Video1.mp4');
   vid2 = createVideo('Video2.mp4');
   vid3 = createVideo('Video3.mp4');
   vid1.hide();
@@ -28,7 +28,7 @@ function setup() {
   // it makes the canvas, buttons, adds videos to the array. )
   
   createCanvas(1280, 720);
-  videos[0] = vid1;
+  videos[0] = vid1; 
   videos[1] = vid2;
   videos[2] = vid3;
   button = createButton('play');
